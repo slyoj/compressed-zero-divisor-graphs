@@ -29,6 +29,6 @@ pip install -r requirements.txt
 python odzhile.py
 
 ### Graphs
-![n=2](graph_n2.png)
-![n=3](graph_n3.png)
-![n=4](graph_n4.png)
+https://graph_n2.png/
+https://graph_n3.png/
+https://graph_n4.png/
