@@ -27,7 +27,7 @@ Study the compressed zero-divisor graph Γ~(R) of finite rings — specifically 
 ```bash
 pip install -r requirements.txt
 python odzhile.py
-
+```
 ### Graphs
 https://graph_n2.png/
 https://graph_n3.png/
